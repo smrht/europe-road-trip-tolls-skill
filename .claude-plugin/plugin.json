@@ -1,0 +1,28 @@
+{
+  "name": "europe-road-trip-tolls",
+  "version": "1.0.0",
+  "description": "Vignettes, tolls and emission stickers for a drive through Europe, and a check of plate, class and dates before you pay. No key or account.",
+  "author": {
+    "name": "Samautomation",
+    "url": "https://vignettenoostenrijk.nl"
+  },
+  "homepage": "https://vignettenoostenrijk.nl/ai-skill-autoreis/",
+  "repository": "https://github.com/smrht/europe-road-trip-tolls-skill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "displayName": "Europe road trip tolls",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "vignette",
+    "road trip",
+    "toll",
+    "crit-air",
+    "umweltzone",
+    "austria",
+    "flux libre",
+    "vignet",
+    "maut"
+  ],
+  "privacyPolicyUrl": "https://github.com/smrht/europe-road-trip-tolls-skill/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/smrht/europe-road-trip-tolls-skill/issues"
+}

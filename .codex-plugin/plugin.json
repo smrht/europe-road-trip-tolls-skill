@@ -1,0 +1,36 @@
+{
+  "name": "europe-road-trip-tolls",
+  "version": "1.0.0",
+  "description": "Vignettes, tolls and emission stickers for a drive through Europe, and a check of plate, class and dates before you pay. No key or account.",
+  "author": {
+    "name": "Samautomation",
+    "url": "https://vignettenoostenrijk.nl"
+  },
+  "homepage": "https://vignettenoostenrijk.nl/ai-skill-autoreis/",
+  "repository": "https://github.com/smrht/europe-road-trip-tolls-skill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Europe road trip tolls",
+    "shortDescription": "Vignettes, tolls and stickers for your drive",
+    "longDescription": "Tell it where you drive and when. It works out vignettes with the cheapest mix of durations, Austrian section tolls, Crit'Air and German stickers and French motorways without toll booths. Compares plate, country, class and dates of an order with your registration document before you pay. Prices come from an independent application service, not a government. Never orders or pays without asking.",
+    "developerName": "Samautomation",
+    "category": "Travel",
+    "capabilities": [
+      "Plan tolls for a trip",
+      "Check an order before paying"
+    ],
+    "websiteURL": "https://vignettenoostenrijk.nl/ai-skill-autoreis/",
+    "supportURL": "https://github.com/smrht/europe-road-trip-tolls-skill/issues",
+    "privacyPolicyURL": "https://github.com/smrht/europe-road-trip-tolls-skill/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/smrht/europe-road-trip-tolls-skill/blob/main/LICENSE",
+    "defaultPrompt": [
+      "We drive from Utrecht to Croatia in July. What do we need?",
+      "Is this vignette order right?",
+      "Do I still have to pay toll for my drive to Caen?"
+    ],
+    "brandColor": "#0B4D3A",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}
